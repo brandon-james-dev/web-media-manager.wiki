@@ -1,0 +1,1 @@
+Web Media Manager · [Source](https://github.com/brandon-james-dev/web-media-manager) · [Live demo](https://brandon-james-dev.github.io/web-media-manager/) · [Report an issue](https://github.com/brandon-james-dev/web-media-manager/issues)
